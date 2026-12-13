@@ -29,6 +29,14 @@ https://pith.day/api/mcp
 Streamable HTTP. Sign-in happens in your browser over OAuth 2.1: the server issues the token, the client never sees a password of yours.
 
 <details>
+<summary><b>ChatGPT</b></summary>
+
+1. Open [Pith in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6acaa43f4ccc81919981001b53c1ac7e) and tap **+ Connect**. No address needed.
+1. Sign in with email or Google when ChatGPT opens pith.day, and approve what it asks for.
+
+</details>
+
+<details>
 <summary><b>Claude (web, desktop, mobile)</b></summary>
 
 1. Customize → Connectors → + → Add custom connector.
@@ -283,7 +291,7 @@ Not today. Instagram stories, feed posts, carousels and reels are what it does.
 <details>
 <summary><b>Which clients work?</b></summary>
 
-Anything that speaks remote MCP over streamable HTTP with OAuth: Claude and Claude Code, Cursor, VS Code, and a growing list of others.
+ChatGPT, from Pith's listing in its plugins. And anything that speaks remote MCP over streamable HTTP with OAuth: Claude and Claude Code, Cursor, VS Code, and a growing list of others.
 
 </details>
 
